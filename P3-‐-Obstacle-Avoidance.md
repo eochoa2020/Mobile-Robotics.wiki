@@ -46,4 +46,4 @@ For the linear speed I have chosen to use a constant because if it depended on t
 angular_speed = K * car_force[1]
 ```
 # Execution
-In the following video, we can observe the outcome: [Video](https://youtu.be/RKz9B0zauEY?si=NqvmkW9ZCUlR4kRn)
+In the following video, we can observe the result: [Video](https://youtu.be/RKz9B0zauEY?si=NqvmkW9ZCUlR4kRn)
