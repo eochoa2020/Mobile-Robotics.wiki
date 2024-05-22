@@ -5,7 +5,7 @@ The purpose of this assignment is to program a vacuum cleaner using the laser. W
 The heart of the program consists of an infinite loop with a state machine where the robot's decision-making takes place. It consists of 4 states: move forward, move backward, turn and spiral.
 
 
-![](https://github.com/eochoa2020/Rob-Movil/blob/main/states.jpg)
+<img src="https://github.com/eochoa2020/Mobile-Robotics/blob/main/p1/states.jpg" width="600"/> <br>
 
 **MOVE FORWARD**
 
@@ -30,7 +30,7 @@ In this state, the robot also checks if it has an obstacle nearby to change to t
 First, I tried running the code without the spiral state to see the result. It covers a decent amount of surface but this method is too slow.
 
 
-![](https://github.com/eochoa2020/Rob-Movil/blob/main/sinSPIRAL.png)
+![](https://github.com/eochoa2020/Mobile-Robotics/blob/main/p1/sinSPIRAL.png)
 
 
 Using the spiral method covers more surface area in less time, making it an effective navigation algorithm.
